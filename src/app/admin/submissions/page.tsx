@@ -72,7 +72,7 @@ function AdminSubmissionsContent() {
 
   return (
     <AuthGuard requireRole="ADMIN">
-      <div className="flex min-h-screen bg-[#f8fafc] text-slate-900 font-sans">
+      <div className="flex flex-col md:flex-row min-h-screen bg-[#f8fafc] text-slate-900 font-sans">
         <AdminSidebar />
 
         <main className="flex-1 min-w-0 flex flex-col">

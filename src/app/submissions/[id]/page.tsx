@@ -113,7 +113,7 @@ export default function SubmissionDetailPage() {
   if (isLoading) {
     return (
       <AuthGuard>
-        <div className="flex min-h-screen bg-[#f8fafc] text-slate-900 font-sans">
+        <div className="flex flex-col md:flex-row min-h-screen bg-[#f8fafc] text-slate-900 font-sans">
           <Sidebar />
           <div className="flex-1 flex items-center justify-center">
             <Loader2 className="w-10 h-10 animate-spin text-indigo-600" />
@@ -126,7 +126,7 @@ export default function SubmissionDetailPage() {
   if (!submission) {
     return (
       <AuthGuard>
-        <div className="flex min-h-screen bg-[#f8fafc] text-slate-900 font-sans">
+        <div className="flex flex-col md:flex-row min-h-screen bg-[#f8fafc] text-slate-900 font-sans">
           <Sidebar />
           <div className="flex-1 p-8 text-center">
             <p className="text-slate-500">Submission not found.</p>
@@ -150,7 +150,7 @@ export default function SubmissionDetailPage() {
 
   return (
     <AuthGuard>
-      <div className="flex min-h-screen bg-[#f8fafc] text-slate-900 font-sans">
+      <div className="flex flex-col md:flex-row min-h-screen bg-[#f8fafc] text-slate-900 font-sans">
         <Sidebar />
 
         <main className="flex-1 min-w-0 flex flex-col">
